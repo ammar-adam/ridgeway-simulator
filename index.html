@@ -20,13 +20,41 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <link rel="icon" href="./cup.svg" />
-  <script type="module" crossorigin src="./assets/index-BRu_Lbut.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DhSykqaB.css">
+  <script type="module" crossorigin src="./assets/index-8Bwcl5QT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-pD_ZEA4X.css">
 </head>
 <body>
 <canvas id="world" aria-label="Ridgeway Plaza at night"></canvas>
 <main id="ui"><div style="display:grid;min-height:100%;place-items:center;font:bold 18px Arial,sans-serif;color:#ffecca">Lighting up Ridgeway…</div></main>
 <noscript><style>#ui,#world{display:none}</style>Enable JavaScript and WebGL 2 to play Ridgeway Simulator.</noscript>
 <section id="modal"></section>
+<aside id="loadHelp" hidden role="status" style="position:fixed;z-index:30;inset:auto 12px max(18px,env(safe-area-inset-bottom)) 12px;margin:auto;max-width:360px;padding:18px 20px;background:#172433;color:#fff9ed;border:1px solid #83909e;border-radius:16px;box-shadow:0 10px 36px #0007;font:16px/1.4 Outfit,Arial,sans-serif">
+  <b id="loadNote">Still loading the plaza?</b>
+  <div style="display:flex;gap:16px;margin-top:12px">
+    <button id="tryLoad" style="font-weight:bold;font-size:16px;background:#ffcf57;color:#171b25;border:0;padding:12px 17px;border-radius:10px">Reload game</button>
+    <button id="waitLoad" style="font-size:15px;border:0;background:transparent;color:#fff">Keep waiting</button>
+  </div>
+</aside>
+<script>
+  // Works even if the main bundle never finishes downloading.
+  (function(){
+    const card=document.getElementById('loadHelp'),note=document.getElementById('loadNote'),wait=document.getElementById('waitLoad')
+    let timer
+    function status(state){
+      clearTimeout(timer)
+      card.hidden=true
+      if(state==='ready')return
+      const fail=state==='error'
+      wait.style.display=fail?'none':''
+      note.textContent=fail?'The game couldn’t load. Check your connection or WebGL settings.':'Still loading? You can wait or try again.'
+      timer=setTimeout(()=>{card.hidden=false},fail?0:14000)
+    }
+    document.getElementById('tryLoad').onclick=()=>location.reload()
+    wait.onclick=()=>{card.hidden=true}
+    window.addEventListener('plaza-load',e=>status(e.detail))
+    window.addEventListener('error',e=>{if(e.target instanceof HTMLScriptElement&&e.target.type==='module')status('error')},true)
+    status('loading')
+  })()
+</script>
 </body>
 </html>
