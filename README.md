@@ -52,7 +52,7 @@ Try the **Friday Food Run** for a three-stop challenge. Park, collect the orders
 
 ## Saves and privacy
 
-Your progress stays in this browser on this device. Clearing site data clears your save. The game asks before enabling Google Analytics to measure visits and game starts. Use **Privacy** on the title screen to change your choice. You can play with analytics off. Tokens, orders and fines exist only in the game.
+Your progress stays in this browser on this device. Clearing site data clears your save. The live game uses [Umami](https://umami.is/privacy) to count page views and game starts without analytics cookies. It uses your IP address and browser details to estimate daily visitors and approximate location. Use **Privacy** on the title screen to turn off future counts in this browser. Global Privacy Control and Do Not Track also keep counting off. Tokens, orders and fines exist only in the game.
 
 ## About the project
 
