@@ -54,7 +54,7 @@ Try the **Friday Food Run** for a three-stop challenge. Park, collect the orders
 
 Progress stays in this browser. Clearing site data clears the save. Tokens, orders and fines exist only in the game.
 
-The live site uses [Umami](https://umami.is/privacy) for visits, referrals and game starts. [PostHog](https://posthog.com/privacy) counts starts, referral channels, active playtime and gameplay milestones. Both process IP and browser details to estimate visitors daily without analytics cookies. A local yes/no flag marks a first start. No player accounts, recordings, saved orders or driving routes go to either service.
+The live site uses [Umami](https://umami.is/privacy) for visits, referrals and game starts. [PostHog](https://posthog.com/privacy) counts starts, referral channels, active playtime and gameplay milestones. Both process IP and browser details to estimate visitors daily without analytics cookies. Local flags and a 30-minute timer distinguish first visits, first plays and a first return to play. Only the category goes to PostHog. The timer stays on this device. No player accounts, recordings, saved orders or driving routes go to either service.
 
 Use **Privacy** on the title screen to turn counting off in this browser. Global Privacy Control and Do Not Track keep it off too. Offline play sends no analytics.
 
