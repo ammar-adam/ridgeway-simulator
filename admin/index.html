@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; frame-src https://script.google.com https://accounts.google.com https://*.googleusercontent.com">
+  <title>Owner sign-in · Ridgeway Simulator</title>
+  <link rel="icon" href="../cup.svg">
+  <link rel="stylesheet" href="./access.css">
+  <script src="./access.js" defer></script>
+</head>
+<body>
+  <main id="gate">
+    <section aria-labelledby="heading">
+      <div class="photo" aria-hidden="true"></div>
+      <div class="copy">
+        <div class="brand"><img alt="" src="../cup.svg" width="34" height="34"><span>Ridgeway <b>Simulator</b></span></div>
+        <div class="intro">
+          <p class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg>Owner only</p>
+          <h1 id="heading">Plaza analytics</h1>
+          <p id="status" role="status">Sign in with the Google account that owns Ridgeway Simulator.</p>
+          <div id="actions" hidden>
+            <a id="login" class="main" target="_blank" rel="noopener noreferrer">Sign in with Google <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+            <button id="retry" type="button">Try again here</button>
+          </div>
+          <noscript>Enable JavaScript to sign in.</noscript>
+        </div>
+        <a class="back" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 4 12l7 7M4 12h16"/></svg>Back to the game</a>
+      </div>
+      <a class="credit" href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">© OpenStreetMap contributors</a>
+    </section>
+  </main>
+</body>
+</html>
