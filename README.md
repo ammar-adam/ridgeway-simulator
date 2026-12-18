@@ -52,7 +52,11 @@ Try the **Friday Food Run** for a three-stop challenge. Park, collect the orders
 
 ## Saves and privacy
 
-Your progress stays in this browser on this device. Clearing site data clears your save. The live game uses [Umami](https://umami.is/privacy) to count page views and game starts without analytics cookies. It uses your IP address and browser details to estimate daily visitors and approximate location. Use **Privacy** on the title screen to turn off future counts in this browser. Global Privacy Control and Do Not Track also keep counting off. Tokens, orders and fines exist only in the game.
+Progress stays in this browser. Clearing site data clears the save. Tokens, orders and fines exist only in the game.
+
+The live site uses [Umami](https://umami.is/privacy) for visits, referrals and game starts. [PostHog](https://posthog.com/privacy) counts starts, referral channels, active playtime and gameplay milestones. Both process IP and browser details to estimate visitors daily without analytics cookies. A local yes/no flag marks a first start. No player accounts, recordings, saved orders or driving routes go to either service.
+
+Use **Privacy** on the title screen to turn counting off in this browser. Global Privacy Control and Do Not Track keep it off too. Offline play sends no analytics.
 
 ## About the project
 
