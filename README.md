@@ -10,7 +10,7 @@ Explore Erin Mills Centre and Platinum Centre in Mississauga, Ontario. Walk into
 
 ## First visit
 
-1. Press **Play**. You’ll start on the sidewalk outside **Nawab’s Legendary BBQ**, unit 117.
+1. Press **Play Free Roam**. You’ll start on the sidewalk outside **Nawab’s Legendary BBQ**, unit 117.
 2. Walk through the door or choose **Step inside**. Head to the counter, open **Menu**, pick a dish and pay with game tokens.
 3. **Pick up tray**, choose **Tables** and take a seat. You can eat there, save food in your bag or talk to someone across the table.
 4. Head outside, open the **Plaza guide** and search for **Jabal Coffee House**. Set a destination, follow the path or get in your car. Try finding the lounge behind the arch.
@@ -23,7 +23,9 @@ Open **Things to do** to change your outfit or car, try a game or explore the pl
 
 Open **Missions** in Free Roam. Find a spot, free your blocked car, pick up three orders before curfew, join the Sumaq line or shop for Mom at Apna Farm. Win any two to unlock **Iftar Rush**. Try the same **Daily Challenge** as your friends before midnight in Toronto. **Share score** saves a story image and copies a challenge link where your browser allows it.
 
-Paste the message into a group chat. Friends can tap the gold button to try your activity and compare points, or choose **Free Roam**. The link includes the activity, your points and the date for a Daily Challenge. It leaves out your nickname and guest ID. Daily links open a regular round after midnight in Toronto. Only scores you earn count toward your standings.
+The 1080 × 1920 card includes a photo from your round, your result, points, time and rating. It also shows your nickname if you saved one. Leave the nickname blank for an anonymous image.
+
+Paste the message into a group chat. Friends can tap the small row with your score to try your activity and compare points. **Play Free Roam** always starts an ordinary visit. The link includes the activity, your points and the date for a Daily Challenge. It leaves out your nickname and guest ID. Daily links open a regular round after midnight in Toronto. Only scores you earn count toward your standings.
 
 ## Minigames
 
