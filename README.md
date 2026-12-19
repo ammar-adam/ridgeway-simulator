@@ -1,8 +1,8 @@
 # Ridgeway Simulator
 
-**[Play on your phone or computer](https://ridgewaysimulator.xyz/)** · [First visit](#first-visit) · [Minigames](#minigames) · [Controls](#controls)
+**[Play on your phone or computer](https://ridgewaysimulator.xyz/)** · [First visit](#first-visit) · [Find your way](#find-your-way) · [Minigames](#minigames) · [Controls](#controls)
 
-You came for one chai. Your friends are in the other plaza, someone’s waiting for your parking spot, and now you’re in goal for sudden death.
+You’re outside Nawab’s. Your friends are at Jabal. Everyone just texted “I’m here.”
 
 [![Ridgeway Simulator at night outside Nawab’s Legendary BBQ](preview.jpg)](https://ridgewaysimulator.xyz/)
 
@@ -13,13 +13,32 @@ Explore Erin Mills Centre and Platinum Centre in Mississauga, Ontario. Walk into
 1. Press **Play Free Roam**. You’ll start on the sidewalk outside **Nawab’s Legendary BBQ**, unit 117.
 2. Walk through the door or choose **Step inside**. Head to the counter, open **Menu**, pick a dish and pay with game tokens.
 3. **Pick up tray**, choose **Tables** and take a seat. You can eat there, save food in your bag or talk to someone across the table.
-4. Head outside, open the **Plaza guide** and search for **Jabal Coffee House**. Set a destination, follow the path or get in your car. Try finding the lounge behind the arch.
+4. Tap **Find**, search for **Jabal Coffee House** and choose **Directions**. Look for the lounge behind the arch.
 
 | Jabal Coffee House | Spice Villa |
 | --- | --- |
 | ![Coffee bar and the arch leading to the lounge](media/jabal.jpg) | ![Blue chairs and the planted wall at Spice Villa](media/spice-villa.jpg) |
 
-Open **Things to do** to change your outfit or car, try a game or explore the plaza. Earn tokens by matching pickup tickets, meeting people and winning games. Bad parking and unsafe driving can cost you tokens.
+## Find your way
+
+Tap **Find** or press **/** outside or inside any shop in Free Roam. Search for a name, dish, address, unit number, activity or ride. Try **iced jabal latte**, **#117**, **soccer** or **change car**. Filter by centre or category. The heart saves a shop on this browser.
+
+| I want to… | What to tap |
+| --- | --- |
+| Go straight in | Choose the shop and tap **Step inside**. |
+| Explore on foot | Choose **Directions** and follow the yellow path, or tap **Walk there**. Move the stick or use the keys to take over. You stop outside the door. |
+| Drive there | Choose **Directions** and get in a car. Follow the yellow path to the suggested **P**. Park there or use a different open bay. Continue on foot to the flag. |
+| Order a dish | Tap the dish to see it in 3D, then **Go to counter**. Check the order before you buy it with game tokens. |
+| Find my car | Open **Map → Your car → Return to car**. |
+| Stop directions | Tap the destination at the top of the screen and choose **End route**. |
+
+**Map** opens both plazas. Tap a building to see its shops or the west courts to play a sport. Mint marks Erin Mills Centre and amber marks Platinum Centre. Choose one centre for a closer view.
+
+Inside **Find**, tap **Map** after a search to see matching shops. Tap a dot or use the arrows to browse. The gold flag marks the selected door. **List** returns to the same search. At shops with two doors, Find starts with the nearer one and remembers an entrance you choose for directions.
+
+**Copy link** on a shop page gives you a link to that entrance. Try [Jabal Coffee House](https://ridgewaysimulator.xyz/#place/jabal-coffee-house) or [Matari’s Platinum Drive door](https://ridgewaysimulator.xyz/#place/matari-coffee-co/other). **Play Free Roam** starts you outside Nawab’s with the route marked. **View shared place** opens the shop details instead. Each person plays in their own game.
+
+Open **Activities** to change your outfit or car, try a game or explore the plaza. Earn tokens by matching pickup tickets, meeting people and winning games. Bad parking and unsafe driving can cost you tokens.
 
 Open **Missions** in Free Roam. Find a spot, free your blocked car, pick up three orders before curfew, join the Sumaq line or shop for Mom at Apna Farm. Win any two to unlock **Iftar Rush**. Try the same **Daily Challenge** as your friends before midnight in Toronto. **Share score** saves a story image and copies a challenge link where your browser allows it.
 
@@ -29,7 +48,7 @@ Paste the message into a group chat. Friends can tap the small row with your sco
 
 ## Minigames
 
-Open **Things to do → Games**. Choose a quick round or check your best. The café games also have shortcuts inside the shops. **Ice rink** offers hockey and untimed skating year-round. Push off, glide and spin. In December the plaza gets snowy and it takes longer to stop the car. Use **Winter** in Things to do to change the weather.
+Open **Activities → Games**. Choose a quick round or check your best. The café games also have shortcuts inside the shops. **Ice rink** offers hockey and untimed skating year-round. Push off, glide and spin. In December the plaza gets snowy and it takes longer to stop the car. Use **Winter** in Activities to change the weather.
 
 | Game | How to play |
 | --- | --- |
@@ -45,7 +64,7 @@ Open **Things to do → Games**. Choose a quick round or check your best. The ca
 | Kunafa Cheese Pull | At Kanafani, serve after 75 cm or lift higher for more points. |
 | Pani Puri Challenge | Fill and eat eight at Chai Pani before three crack. |
 | Tray Carry | Walk the full tray to a table at Jabal. Pause for customers and keep it level. |
-| Auntie Radar | Walk to Nawab’s, using cars and crowds to stay out of sight. |
+| Don’t Get Spotted | Walk to Nawab’s, using cars and crowds to stay out of sight. |
 | Find Your Friend | Check the photo clue, then wave at the right group. You have three tries. |
 | Parking | Follow the **P** marker, pull up beside the bay and brake between the lines. Hit the green for the best reward. |
 
@@ -64,8 +83,10 @@ Open **Things to do → Games**. Choose a quick round or check your best. The ca
 | Brake, then reverse | Space to brake, hold S to reverse | Brake, then pull the stick down |
 | Missions outside, menu inside | M | Missions or Menu |
 | Missions from inside | Shift + M | Missions |
-| Map outside | N | Minimap |
-| Activities, outfit, garage | F, U, J | Things to do |
+| Find places and games | / | Find |
+| Both plazas | N | Map outside or Find → Map inside |
+| Follow a route on foot | Hold Space | Walk there in Free Roam or hold the route button in a mission |
+| Activities, outfit, garage | F, U, J | Activities |
 | Bag, passport, photo mode | B, I, P | Bag, Passport, Camera |
 | Photo booth | C | Camera, then Photo booth |
 | Leave a shop or pause | X to leave, Esc to pause | Exit or pause icon |
@@ -84,7 +105,7 @@ The live site uses [Umami](https://umami.is/privacy) for visits, referrals and g
 
 The game saves a random guest ID, personal bests and up to 100 top rounds per board in this browser. **This device only** compares your own scored rounds by points, then time. Where online rankings are available, the score service checks your ID and result. Choose a nickname or guest label to post publicly, or keep results private on this device. You can change this under **Missions**. Your guest ID and nickname do not go to analytics.
 
-If **Live plaza** appears under Things to do, it is off until you join. Other people in your lot can see your nickname, appearance, outdoor game position and preset reactions. The Cloudflare connection is separate from player counts. Choose a nickname without personal details. Tap the player count to wave or leave. Shops, missions and mini-games stay private.
+If **Live plaza** appears under Activities, it is off until you join. Other people in your lot can see your nickname, appearance, outdoor game position and preset reactions. The Cloudflare connection is separate from player counts. Choose a nickname without personal details. Tap the player count to wave or leave. Shops, missions and mini-games stay private.
 
 Use **Privacy** on the title screen to turn counting off in this browser. Global Privacy Control and Do Not Track keep it off too. Offline play sends no analytics.
 
