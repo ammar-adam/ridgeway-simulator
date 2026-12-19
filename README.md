@@ -10,7 +10,7 @@ Explore Erin Mills Centre and Platinum Centre in Mississauga, Ontario. Walk into
 
 ## First visit
 
-1. Pick **Free Roam** and press **Play**. You’ll start on the sidewalk outside **Nawab’s Legendary BBQ**, unit 117.
+1. Press **Play**. You’ll start on the sidewalk outside **Nawab’s Legendary BBQ**, unit 117.
 2. Walk through the door or choose **Step inside**. Head to the counter, open **Menu**, pick a dish and pay with game tokens.
 3. **Pick up tray**, choose **Tables** and take a seat. You can eat there, save food in your bag or talk to someone across the table.
 4. Head outside, open the **Plaza guide** and search for **Jabal Coffee House**. Set a destination, follow the path or get in your car. Try finding the lounge behind the arch.
@@ -21,15 +21,30 @@ Explore Erin Mills Centre and Platinum Centre in Mississauga, Ontario. Walk into
 
 Open **Things to do** to change your outfit or car, try a game or explore the plaza. Earn tokens by matching pickup tickets, meeting people and winning games. Bad parking and unsafe driving can cost you tokens.
 
-Try the **Friday Food Run** for a three-stop challenge. Park, collect the orders, return to your car and share the score card with the friends who said they’d only be five minutes.
+Open **Missions** in Free Roam. Find a spot, free your blocked car, pick up three orders before curfew, join the Sumaq line or shop for Mom at Apna Farm. Win any two to unlock **Iftar Rush**. Try the same **Daily Challenge** as your friends before midnight in Toronto. **Share score** saves a story image and copies a challenge link where your browser allows it.
+
+Paste the message into a group chat. Friends can tap the gold button to try your activity and compare points, or choose **Free Roam**. The link includes the activity, your points and the date for a Daily Challenge. It leaves out your nickname and guest ID. Daily links open a regular round after midnight in Toronto. Only scores you earn count toward your standings.
 
 ## Minigames
+
+Open **Things to do → Games**. Choose a quick round or check your best. The café games also have shortcuts inside the shops. **Ice rink** offers hockey and untimed skating year-round. Push off, glide and spin. In December the plaza gets snowy and it takes longer to stop the car. Use **Winter** in Things to do to change the weather.
 
 | Game | How to play |
 | --- | --- |
 | Pool | Race the CPU to four balls. Tap a ball to aim, set the power and shoot. A scratch puts that shot’s colours back. |
 | Penalties | Pick a corner and time your kick. Next, take the gloves and dive or hold the middle. Ties go to sudden death. |
 | Cricket | Bat or bowl first in a one-over chase. Set your line and length, choose a delivery and time the release. |
+| Hockey | Score five in ten shots. Aim with arrows or tap the net, then hold Shoot and release in green. Change corners to beat the goalie. |
+| Badminton | Clear it deep, drop it short or smash a high return. First to five or a lead at the bell wins. |
+| Golf Simulator | Set power and timing for a long drive and two shots at the pin. Watch the wind. |
+| Carrom | Flick the striker at Chachee’s Chai Cafe. Pocket a coin with the queen or on the turn after to cover her. |
+| Karak Chai Pour | Line up the stream at Mutabak Karak and lift your finger when each cup reaches green. |
+| Bun Kebab Assembly | At Yaaron Ka Adda, follow the ticket from left to right. |
+| Kunafa Cheese Pull | At Kanafani, serve after 75 cm or lift higher for more points. |
+| Pani Puri Challenge | Fill and eat eight at Chai Pani before three crack. |
+| Tray Carry | Walk the full tray to a table at Jabal. Pause for customers and keep it level. |
+| Auntie Radar | Walk to Nawab’s, using cars and crowds to stay out of sight. |
+| Find Your Friend | Check the photo clue, then wave at the right group. You have three tries. |
 | Parking | Follow the **P** marker, pull up beside the bay and brake between the lines. Hit the green for the best reward. |
 
 | Pool at the billiard lounge | Defending a penalty |
@@ -45,22 +60,35 @@ Try the **Friday Food Run** for a three-stop challenge. Park, collect the orders
 | Talk, order or park | E for the current action, T to talk | Tap the action button |
 | Get in or out | G | Get in / Get out |
 | Brake, then reverse | Space to brake, hold S to reverse | Brake, then pull the stick down |
-| Map outside, menu inside | M | Minimap or Menu |
+| Missions outside, menu inside | M | Missions or Menu |
+| Missions from inside | Shift + M | Missions |
+| Map outside | N | Minimap |
 | Activities, outfit, garage | F, U, J | Things to do |
-| Bag, passport, camera | B, P, C | Bag, Passport, Camera |
+| Bag, passport, photo mode | B, I, P | Bag, Passport, Camera |
+| Photo booth | C | Camera, then Photo booth |
 | Leave a shop or pause | X to leave, Esc to pause | Exit or pause icon |
+
+## Photo mode
+
+In Free Roam press **P** or tap the camera inside or outside. Pick **Story** (1080 × 1920) or **Wide** (1920 × 1080). **Save photo** downloads a PNG of the framed view with the game address in a corner. The controls and grid stay out of the picture. For a sticker or a postcard, choose **Photo booth** or use **C** during play.
+
+**Angles** (V) cycles between a portrait, a view from above and your starting view. In a shop it frames the counter and the front windows. Drag to look. Move with the touch stick or WASD and change height with + and − or E and Q. Hold Shift to move faster. Tap something in the scene to focus, then adjust **Depth blur**. Change the time of day, try a filter, or zoom. **Hide** or H hides all controls. Tap the picture to bring them back. **R** resets the camera. Close with X, Escape or P to return to the same moment. Photos stay on your device.
 
 ## Saves and privacy
 
 Progress stays in this browser. Clearing site data clears the save. Tokens, orders and fines exist only in the game.
 
-The live site uses [Umami](https://umami.is/privacy) for visits, referrals and game starts. [PostHog](https://posthog.com/privacy) counts starts, referral channels, active playtime and gameplay milestones. Both process IP and browser details to estimate visitors daily without analytics cookies. Local flags and a 30-minute timer distinguish first visits, first plays and a first return to play. Only the category goes to PostHog. The timer stays on this device. No player accounts, recordings, saved orders or driving routes go to either service.
+The live site uses [Umami](https://umami.is/privacy) for visits, referrals and game starts. [PostHog](https://posthog.com/privacy) counts starts, referral channels, active playtime and gameplay milestones. Both process IP and browser details to estimate visitors daily without analytics cookies. Local flags and a 30-minute timer distinguish first visits, first plays and a first return to play. PostHog receives the return category, activity, score and duration. The timer stays on this device. No player accounts, recordings, saved orders or driving routes go to either service.
+
+The game saves a random guest ID, personal bests and up to 100 top rounds per board in this browser. **This device only** compares your own scored rounds by points, then time. Where online rankings are available, the score service checks your ID and result. Choose a nickname or guest label to post publicly, or keep results private on this device. You can change this under **Missions**. Your guest ID and nickname do not go to analytics.
+
+If **Live plaza** appears under Things to do, it is off until you join. Other people in your lot can see your nickname, appearance, outdoor game position and preset reactions. The Cloudflare connection is separate from player counts. Choose a nickname without personal details. Tap the player count to wave or leave. Shops, missions and mini-games stay private.
 
 Use **Privacy** on the title screen to turn counting off in this browser. Global Privacy Control and Do Not Track keep it off too. Offline play sends no analytics.
 
 ## About the project
 
-An independent, unofficial game about a night out at Ridgeway. Shop names identify real businesses. Interiors, storefronts, menus, prices and locations are approximations and can change. The shops and the City of Mississauga are not affiliated with the game.
+An independent, unofficial game about a night out at Ridgeway. Shop names identify real businesses. Interiors, storefronts, menus and locations are approximations and can change. The shops and the City of Mississauga are not affiliated with the game.
 
 This repository serves the playable release on GitHub Pages. To run this build locally, serve the repository root with a static web server, for example `python -m http.server 8000 --bind localhost`, then open the loopback address it prints in your browser. No build step is needed.
 
