@@ -46,9 +46,21 @@ The 1080 × 1920 card includes a photo from your round, your result, points, tim
 
 Paste the message into a group chat. Friends can tap the small row with your score to try your activity and compare points. **Play Free Roam** always starts an ordinary visit. The link includes the activity, your points and the date for a Daily Challenge. It leaves out your nickname and guest ID. Daily links open a regular round after midnight in Toronto. Only scores you earn count toward your standings.
 
+## Weather at Ridgeway
+
+Open **Activities → Weather** or search for **weather** in Find. **Live** follows Mississauga’s [Environment Canada observations](https://api.weather.gc.ca/collections/citypageweather-realtime/items/on-24?f=json). The nearby station can differ from the plaza. Check the time of the reading in the weather panel. **Time of day** switches between Ridgeway’s late-night lighting and local daylight.
+
+Rain darkens the pavement and lengthens stops. Flurries and heavier snow change grip and how many spaces are plowed in. Cold, dry weather brings out winter coats. Fog shortens the view down the parking aisles. Daily challenges keep fixed conditions for everyone.
+
+Choose **Clear**, **Rain**, **Snow** or **Fog** to keep a scene and stop automatic updates. An earlier Winter on or off setting still applies until you choose **Live**. If you use Do Not Track or Global Privacy Control, Live starts off. Without a recent observation the game uses seasonal conditions, with snow in December.
+
+Live checks the city feed while you play, usually every 15 minutes. The browser sends a standard web request with your IP to Environment and Climate Change Canada. The game never asks for your location. It saves the latest reading and your preference in this browser.
+
+Contains information licenced under the [Data Server End-use Licence of Environment and Climate Change Canada](https://eccc-msc.github.io/open-data/licence/readme_en/).
+
 ## Minigames
 
-Open **Activities → Games**. Choose a quick round or check your best. The café games also have shortcuts inside the shops. **Ice rink** offers hockey and untimed skating year-round. Push off, glide and spin. In December the plaza gets snowy and it takes longer to stop the car. Use **Winter** in Activities to change the weather.
+Open **Activities → Games**. Choose a quick round or check your best. The café games also have shortcuts inside the shops. **Ice rink** offers hockey and untimed skating year-round. Push off, glide and spin.
 
 | Game | How to play |
 | --- | --- |
