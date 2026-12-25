@@ -19,6 +19,16 @@ Explore Erin Mills Centre and Platinum Centre in Mississauga, Ontario. Walk into
 | --- | --- |
 | ![Coffee bar and the arch leading to the lounge](media/jabal.jpg) | ![Blue chairs and the planted wall at Spice Villa](media/spice-villa.jpg) |
 
+## Play online
+
+Choose **Play Online** to start outside Nawab’s with other players. You can join a public lot as a guest. **Play Free Roam** still starts solo.
+
+* Tap the **player count** or press **L**. Choose **Copy link** to meet someone in this lot. Anyone with the link can join while the lot has space. They still need to choose Play Online.
+* Tap a name above someone or in the list to invite them to a game. If they’re in a shop, **Directions to shop** sets a route to its entrance. **Find a game** can match you with players in other lots. You can keep exploring while you wait.
+* Look out for other players in both plazas and inside shops. Wave, reserve a parking spot or sit together. Moving players cannot crash into you. Parked cars take up space. Your purchases, wallet and progress stay yours.
+* Play head-to-head pool, carrom, soccer, cricket, badminton or hockey. You can also compare scores on the same challenge or race a mission. Each of you keeps your own results.
+* Use **Change lot** to choose a number or nickname. Use **Go solo** to leave without restarting. If a connection drops, the game tries to reconnect. A match may end early.
+
 ## Find your way
 
 Tap **Find** or press **/** outside or inside any shop in Free Roam. Search for a name, dish, address, unit number, activity or ride. Try **iced jabal latte**, **#117**, **soccer** or **change car**. Filter by centre or category. The heart saves a shop on this browser.
@@ -117,7 +127,9 @@ The live site uses [Umami](https://umami.is/privacy) for visits, referrals and g
 
 The game saves a random guest ID, personal bests and up to 100 top rounds per board in this browser. **This device only** compares your own scored rounds by points, then time. Where online rankings are available, the score service checks your ID and result. Choose a nickname or guest label to post publicly, or keep results private on this device. You can change this under **Missions**. Your guest ID and nickname do not go to analytics.
 
-If **Live plaza** appears under Activities, it is off until you join. Other people in your lot can see your nickname, appearance, outdoor game position and preset reactions. The Cloudflare connection is separate from player counts. Choose a nickname without personal details. Tap the player count to wave or leave. Shops, missions and mini-games stay private.
+Online play starts only when you join. Cloudflare handles the connection and uses your IP address to limit rapid joins. Other players can see your in-game name, appearance, vehicle, position, reactions and activity. No precise real-world location is requested. You can keep your guest name. Avoid personal details in a nickname.
+
+There is no open text or voice chat. Tap a name to mute reactions or block a player for this visit. A block hides their character and stops invitations. Spaces they occupy stay reserved. Reports are temporary flags for this visit. Choose **Go solo** to disconnect. Online play works independently of audience counting.
 
 Use **Privacy** on the title screen to turn counting off in this browser. Global Privacy Control and Do Not Track keep it off too. Offline play sends no analytics.
 
