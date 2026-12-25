@@ -11,9 +11,9 @@ Explore Erin Mills Centre and Platinum Centre in Mississauga, Ontario. Walk into
 ## First visit
 
 1. Press **Play Free Roam**. You’ll start on the sidewalk outside **Nawab’s Legendary BBQ**, unit 117.
-2. Walk through the door or choose **Step inside**. Head to the counter, open **Menu**, pick a dish and pay with game tokens.
+2. Walk through the door or choose **Step inside**. Tap a menu board or the screen at the register. Choose **All** to browse the full menu, then pick a dish and pay at the counter with game tokens.
 3. **Pick up tray**, choose **Tables** and take a seat. You can eat there, save food in your bag or talk to someone across the table.
-4. Tap **Find**, search for **Jabal Coffee House** and choose **Directions**. Look for the lounge behind the arch.
+4. Tap **Find**, search for **Jabal Coffee House** and choose **Directions**. Look for the lounge behind the arch. At **Karachi Food Court**, you can switch to **Chickentarian** by tapping the other register.
 
 | Jabal Coffee House | Spice Villa |
 | --- | --- |
